@@ -6,6 +6,14 @@ JVM  - JAVA Virtual Machine
 
 JRE - Java SE Runtime Environment
 
+GUI - Graphical user interface
+
+UI – User interface
+
+EEG – Electroencephalography
+
+SW - Software
+
 ## Dodatek B: Analytické modely
 
 ## Dodatek C: Seznam úkolů
