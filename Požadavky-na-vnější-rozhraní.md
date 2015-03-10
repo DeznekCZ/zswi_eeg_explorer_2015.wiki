@@ -1,4 +1,4 @@
-# Požadavky na vnější rozhraní
+# 4. Požadavky na vnější rozhraní
 
 ##  4.1 Uživatelská rozhraní
 
