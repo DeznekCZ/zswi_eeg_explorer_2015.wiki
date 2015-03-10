@@ -2,7 +2,7 @@
 
 ##  4.1 Uživatelská rozhraní
 
-Z vůle zadavatele je aplikace velmi podobná aplikaci Total Commander.
+UI by mělo být podobné programu Total Comander.
 
 ##  4.2 Hardwarová rozhraní
 
