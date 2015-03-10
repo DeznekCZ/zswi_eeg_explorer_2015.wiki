@@ -2,13 +2,20 @@
 
 ##  2.1 Kontext systému
 
-Tato nezávislá desktopová aplikace nahradí stávající interní aplikaci pro přejmenování EEG souborů a bude srovnatelná s aplikací v matlabu EEGLab.
+Tato nezávislá desktopová aplikace nahradí stávající interní aplikaci pro přejmenování EEG souborů získaných pomocí BrainVision Recorder nebo Brain Vision Analyzer  a bude srovnatelná s aplikací v matlabu EEGLab.
+
+
+
+
+
+
+Pracuje tedy s daty které mají formát rozdělen do tří souborů(*.vhdr, *.vmrk, *.eeg) vysvětlených níže.
 
 ##  2.2 Funkce produktu
 
 Tato aplikace má několik základních funkcí.
 
-1) Přejmenování : Přejmenování souborů podle požadavků koncováho uživatele.
+1) Přejmenování : Přejmenování souborů podle požadavků koncového uživatele nebo implicitně.
 
 2) Editace	           : Práce s daty v jednotlivých souborech.
 
@@ -18,7 +25,13 @@ Tato aplikace má několik základních funkcí.
 
 ##  2.3 Třídy uživatelů
 
-Pracovnící pracující s daty z BrainVision recorderu. Experimentátoři, analyzátoři.
+Uživatelé se dělí na dvě skupiny. Pouze tyto skupiny budou pracovat s naším SW. Doplněný kontextový diagram.
+
+a) Uživatel : 
+
+a. Experimentátor
+
+b. Analyzátor
 
 ##  2.4 Provozní prostředí
 
@@ -34,5 +47,5 @@ Uživatelský manuál(ovládání aplikace),uživatelská dokumentace, video.
 
 ##  2.7 Předpoklady a závislosti
 
-Výpadky verzovacího systému. Potřeba testovacích dat.
+Potřeba testovacích dat. A stálé komunikace při návrhu GUI se zadavatelem.
 
