@@ -1,4 +1,4 @@
-# Funkce systému
+# 3. Funkce systému
 
 Práce s EEG daty získanými pomoci Brain Vision Recorder a Analyzer. Data jsou ve formátu tří souborů *.eeg ,obsahuje surová data, která jsou propojena s dvojicí dalších souborů *.vhdr (tzv. header) , který slouží pro základní údaje o měření. Dále soubor *.vmrk (tzv. marker soubor), který je nutný pro zobrazení signálu. Obsahuje tzv. Markery (doba kdy došlo ke stimulaci).  Přejmenování těchto souborů, editace dat (markerů, headerů), spojování eeg (datových) souborů popřípadě následné vykreslování těchto dat.
 
