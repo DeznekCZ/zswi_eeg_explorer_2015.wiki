@@ -20,4 +20,3 @@ Zařízení s instalovanou Java(Není odzkoušeno na Linux).
 
 ##  4.4 Komunikační rozhraní
 
-Klávesnice ,myš.
