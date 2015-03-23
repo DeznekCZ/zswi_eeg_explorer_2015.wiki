@@ -5,13 +5,13 @@
 Tato nezávislá desktopová aplikace nahradí stávající interní aplikaci pro přejmenování EEG souborů získaných pomocí BrainVision Recorder nebo Brain Vision Analyzer  a bude srovnatelná s aplikací v matlabu EEGLab. (obr. 1)
 
 
-![obr. 1](http://uloz.to/x15BMpFt/obr1-png)
+![obr. 1](http://thi.uloz.to/5/0/6/506a70bbdac1c094c00a398ffdd1ea8d.640x360.jpg)
 
-[obr. 1](http://uloz.to/x15BMpFt/obr1-png)
+[obr. 1](http://thi.uloz.to/5/0/6/506a70bbdac1c094c00a398ffdd1ea8d.640x360.jpg)
 
-![obr. 2](http://uloz.to/xgeaiSZa/obr2-png)
+![obr. 2](http://thi.uloz.to/6/f/5/6f58e6f1d87894766f01e30679ff1ae9.640x360.jpg)
 
-[obr. 2](http://uloz.to/xgeaiSZa/obr2-png)
+[obr. 2](http://thi.uloz.to/6/f/5/6f58e6f1d87894766f01e30679ff1ae9.640x360.jpg)
 
 Aplikace pracuje s daty uloženými ve třech typech souborů (*.vhdr, *.vmrk, *.eeg) vysvětlených níže.
 
