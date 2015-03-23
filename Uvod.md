@@ -2,7 +2,7 @@
 
 ## 1.1 Předmět specifikace
 
-Návrh aplikace pro zpracování souborů s naměřenými EEG daty získanými pomocí Brain Vision Recorder nebo Brain Vision Analyzer  . < Verze 1.1 >
+Návrh aplikace pro zpracování souborů s naměřenými EEG daty získanými pomocí Brain Vision Recorder pro snažší analýzu získaných dat. < Verze 2.0 >
 
 ## 1.2 Typografické konvence
 
@@ -10,11 +10,11 @@ Základní použité písmo v GUI  „Helvetica“. Barevné schéma Java Swing
 
 ## 1.3 Cílové publikum, návod ke čtení
 
-Aplikace je určena pro Experimentátory a Analyzátory, kteří provádí měření EEG pomocí Brain Vision Recorder nebo Brain Vision Analyzer.
+Aplikace je určena pro Analyzátory, kteří provádí měření EEG dat získaných pomocí Brain Vision Recorder nebo Brain Vision Analyzer.
 
 ## 1.4 Rozsah projektu
 
-Cílem projektu je navrhnout aplikaci s vizualizací (GUI) podobnou programu Total Commander. Tato aplikace slouží k přejmenování souborů, spojení více souborů, přejmenování markerů, doplnění metadat pro data získaná pomocí BrainVision Recorder a Brain Vision Analyzer.
+Cílem projektu je vytvořit aplikaci s vizualizací (GUI) podobnou programu Total Commander. Tato aplikace slouží k přejmenování souborů, spojení více souborů, přejmenování markerů a doplnění metadat pro data získaná pomocí BrainVision Recorder.
 
 ## 1.5 Odkazy
 
