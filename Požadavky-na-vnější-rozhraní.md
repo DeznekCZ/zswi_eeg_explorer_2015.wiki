@@ -4,13 +4,13 @@
 
 UI by mělo být podobné programu Total Comander.
 
-![obr 3](http://uloz.to/xPMUcHVd/obr3-png)
+![obr 3](http://thi.uloz.to/d/1/2/d125e23af08a097eccf0f3a771561dc1.640x360.jpg)
 
-[obr 3](http://uloz.to/xPMUcHVd/obr3-png)
+[obr 3](http://thi.uloz.to/d/1/2/d125e23af08a097eccf0f3a771561dc1.640x360.jpg)
 
-![obr 4](http://uloz.to/xvZzJLdj/o4-jpg)
+![obr 4](http://thi.uloz.to/2/8/1/2819441756c8b08583e83e0336e547ca.160x120.jpg)
 
-[obr 4](http://uloz.to/xvZzJLdj/o4-jpg)
+[obr 4](http://thi.uloz.to/2/8/1/2819441756c8b08583e83e0336e547ca.160x120.jpg)
 
 ##  4.2 Hardwarová rozhraní
 
