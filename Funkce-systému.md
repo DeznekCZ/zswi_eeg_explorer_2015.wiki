@@ -1,12 +1,17 @@
 # 3. Funkce systému
 
-Práce s EEG daty získanými pomoci Brain Vision Recorder a Analyzer. Data jsou ve formátu tří souborů *.eeg ,obsahuje surová data, která jsou propojena s dvojicí dalších souborů *.vhdr (tzv. header) , který slouží pro základní údaje o měření. Dále soubor *.vmrk (tzv. marker soubor), který je nutný pro zobrazení signálu. Obsahuje tzv. Markery (doba kdy došlo ke stimulaci).  Přejmenování těchto souborů, editace dat (markerů, headerů), spojování eeg (datových) souborů popřípadě následné vykreslování těchto dat.
+Práce s EEG daty získanými pomoci Brain Vision Recorder a Analyzer. Data jsou uložena pomocí  třech typově odlišných souborů.
 
+1) *.eeg →  obsahuje surová data
+
+2) *.vhdr (tzv. Header) → základní údaje o měření
+
+3) *.vmrk (tzv. marker soubor) →  soubor nutný pro zobrazení signálu.Obsahuje tzv. Markery (doba kdy došlo ke stimulaci). 
+
+Přejmenování těchto souborů, editace dat (markerů, headerů), spojování eeg (datových) souborů popřípadě následné vykreslování těchto dat.
 ##  3.1 Funkce systému 1 
 
-Přejmenování  jednotlivých souborů. Dle požadavků stanovených zadavatelem ve formátu : pohlaví_věk_datum . Tento 
-
-formát by měl být dodržen ve všech souborech tzn. v headerových, markerových i datových souborech.
+Přejmenování  jednotlivých souborů. Dle požadavků stanovených zadavatelem ve formátu : pohlaví_věk_datum_čas . Tento formát by měl být dodržen ve všech souborech tzn. v headerových, markerových i datových souborech.
 
 ### 3.1.1 Popis a priorita
 
@@ -35,19 +40,3 @@ Spojení datové části dle zadáni domluvené se zadavatelem.(Stále se jedná
 ### 3.2.3 Funkční požadavky
 
 Příprava a spojení ostatních souborů tak aby se dalo pracovat s daty i v ostatních programech.
-
-## 3.3 Funkce systému 3 
-
-Vykreslení signálu z datového *.eeg souboru dle dostupných  *.vhdr *.vmrk souborů.
-
-### 3.3.1 Popis a priorita
-
-Vytvoření dialogového okna pro zobrazení signálu z daného souboru. Sekundární priorita.
-
-### 3.3.2 Události a odpovědi
-
-Zobrazení dat s možností ovládání pomocí GUI (posuny, scale, zobrazení markeru).
-
-### 3.3.3 Funkční požadavky
-
-Zobrazení dat dle dostupných *.vhdr *.vmrk souborů.
