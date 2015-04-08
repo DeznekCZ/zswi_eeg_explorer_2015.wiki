@@ -1,0 +1,1 @@
+Nyní musí proběhnout refactoring celé aplikace kvůli změně architektury. Toto je primární úkol ostatní se posouvá na sekundární prioritu pro nastávající iteraci.
