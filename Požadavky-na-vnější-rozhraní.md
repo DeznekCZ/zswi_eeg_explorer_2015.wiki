@@ -14,7 +14,7 @@ UI by mělo být podobné programu Total Comander.
 
 ##  4.2 Hardwarová rozhraní
 
-Zařízení s instalovanou Java(Není odzkoušeno na Linux).
+Zařízení s instalovanou Java (Je odzkoušeno na Windows 7 a 8.1).
 
 ##  4.3 Softwarová rozhraní
 
